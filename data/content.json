@@ -1,0 +1,567 @@
+{
+  "languages": {
+    "EN": {
+      "sections": {
+        "services": {
+          "heading": "Our Services",
+          "description": "Comprehensive logistics solutions tailored to meet your international trade needs"
+        },
+        "partners": {
+          "heading": "Our Partners",
+          "description": "Trusted partnerships that enable us to deliver exceptional service worldwide",
+          "items": [
+            {
+              "id": 1,
+              "name": "Khan Bank",
+              "image": "/images/khan.png"
+            },
+            {
+              "id": 2,
+              "name": "TDB",
+              "image": "/images/tdb.png"
+            },
+            {
+              "id": 3,
+              "name": "Golomt Bank",
+              "image": "/images/golomtbank.png"
+            },
+            {
+              "id": 4,
+              "name": "XacBank",
+              "image": "/images/xacbank.png"
+            }
+          ]
+        },
+        "news": {
+          "heading": "Latest News",
+          "description": "Stay updated with our latest developments and industry insights"
+        },
+        "contact": {
+          "heading": "Contact Us",
+          "description": "Get in touch with our logistics experts for your shipping needs",
+          "getInTouch": "Get in Touch",
+          "email": "Email",
+          "phone": "Phone",
+          "address": "Address",
+          "workingHours": "Working Hours",
+          "fullName": "Full Name",
+          "emailAddress": "Email Address",
+          "phoneNumber": "Phone Number",
+          "message": "Message",
+          "sendMessage": "Send Message",
+          "successMessage": "Thank you for your message. We will get back to you soon."
+        }
+      },
+      "nav": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "partners": "Partners",
+        "news": "News",
+        "contact": "Contact"
+      },
+      "hero": {
+        "title": "Connecting Business Around the World",
+        "subtitle": "Professional freight forwarding and logistics services",
+        "image": "https://trae-api-sg.mchost.guru/api/ide/v1/text_to_image?prompt=shipping%20containers%20stacked%20at%20port%20with%20blue%20sky%20commercial%20photography&image_size=landscape_16_9"
+      },
+      "about": {
+        "title": "About Our Company",
+        "description": "We are a leading international freight forwarding company specializing in sea freight, land freight, and project cargo handling. With decades of experience in the shipping industry, we provide comprehensive logistics solutions to meet your transportation needs.",
+        "image": "/images/freight.png",
+        "highlights": [
+          "In-Depth Knowledge",
+          "Excellence & Leadership",
+          "Competitive Pricing"
+        ]
+      },
+      "services": [
+        {
+          "id": 1,
+          "title": "Import & Export Trading",
+          "description": "Comprehensive international trade solutions connecting global markets with seamless import-export operations and customs expertise.",
+          "icon": "globe"
+        },
+        {
+          "id": 2,
+          "title": "International Sourcing",
+          "description": "Strategic product sourcing from trusted global suppliers, ensuring quality products at competitive prices for your business.",
+          "icon": "search"
+        },
+        {
+          "id": 3,
+          "title": "Trade Documentation",
+          "description": "Expert handling of all international trade documentation, certificates, and compliance requirements for smooth cross-border transactions.",
+          "icon": "document"
+        },
+        {
+          "id": 4,
+          "title": "Global Logistics",
+          "description": "End-to-end logistics solutions for international trade, from supplier to destination with real-time tracking and coordination.",
+          "icon": "shipping"
+        },
+        {
+          "id": 5,
+          "title": "Market Analysis",
+          "description": "Comprehensive market research and trade analysis to identify profitable opportunities and emerging trends in global markets.",
+          "icon": "chart"
+        },
+        {
+          "id": 6,
+          "title": "Trade Finance",
+          "description": "Secure payment solutions and trade finance services including letters of credit, trade guarantees, and currency management.",
+          "icon": "money"
+        }
+      ],
+      "partners": [
+        {
+          "id": 1,
+          "name": "Khan Bank",
+          "logo": "/uploads/a9b58c3f-506b-4f83-876b-0c09a74c65bc.png",
+          "image": "/uploads/a9b58c3f-506b-4f83-876b-0c09a74c65bc.png"
+        },
+        {
+          "id": 2,
+          "name": "TDB",
+          "logo": "/uploads/3afa61f5-0f2f-4546-a623-7892fec2b8f8.png",
+          "image": "/uploads/3afa61f5-0f2f-4546-a623-7892fec2b8f8.png"
+        },
+        {
+          "id": 3,
+          "name": "Golomt Bank",
+          "logo": "/uploads/125cb213-caa5-4cc6-8dc6-353e0c7d3a10.png",
+          "image": "/uploads/125cb213-caa5-4cc6-8dc6-353e0c7d3a10.png"
+        },
+        {
+          "id": 4,
+          "name": "Xac Bank",
+          "logo": "/uploads/ac66f5ac-dcfa-4e4c-8f11-48618562435a.png",
+          "image": "/uploads/ac66f5ac-dcfa-4e4c-8f11-48618562435a.png"
+        }
+      ],
+      "news": [
+        {
+          "id": 1,
+          "title": "New Asian Trade Partnership",
+          "description": "We are excited to announce strategic partnerships with leading manufacturers across Asia, expanding our import-export capabilities.",
+          "image": "/images/baraa.png",
+          "date": "2024-01-31"
+        },
+        {
+          "id": 2,
+          "title": "Enhanced Trade Documentation System",
+          "description": "Our new automated documentation system streamlines international trade processes, reducing processing time by 40%.",
+          "image": "/images/hynalt.png",
+          "date": "2024-01-10"
+        },
+        {
+          "id": 3,
+          "title": "Trade Finance Solutions Launch",
+          "description": "Introducing comprehensive trade finance services including letters of credit and currency hedging for international transactions.",
+          "image": "/images/sustainability.png",
+          "date": "2024-01-05"
+        }
+      ],
+      "contact": {
+        "email": "info@tradelogistics.com",
+        "phone": "+976 99111111",
+        "address": "Ulaanbaatar, Mongolia",
+        "workingHours": "Monday-Friday: 8:00-18:00",
+        "map": {
+          "lat": 47.921944,
+          "lng": 106.915278,
+          "zoom": 15
+        },
+        "hours": {
+          "weekdayStart": "08:00",
+          "weekdayEnd": "18:00",
+          "saturdayStart": "10:00",
+          "saturdayEnd": "16:00",
+          "sundayStart": "",
+          "sundayEnd": ""
+        }
+      },
+      "company": {
+        "name": "Trade Logistics International",
+        "tagline": "Connecting Business Around the World",
+        "phone": "+976 99111111",
+        "email": "info@tradelogistics.com",
+        "address": "Ulaanbaatar, Mongolia"
+      },
+      "admin": {
+        "login": {
+          "title": "Admin Portal",
+          "subtitle": "Sign in to manage your website content",
+          "username": "Username",
+          "password": "Password",
+          "submit": "Sign In",
+          "error": "Invalid credentials",
+          "loading": "Signing in...",
+          "defaultCredentials": "Default credentials"
+        },
+        "dashboard": {
+          "title": "Content Management",
+          "subtitle": "Admin Panel",
+          "language": "Language",
+          "save": "Save Changes",
+          "saving": "Saving...",
+          "success": "✅ Content saved successfully!",
+          "error": "❌ Failed to save content",
+          "logout": "Logout"
+        },
+        "navigation": {
+          "hero": "🎨 Hero Section",
+          "about": "👥 About Us",
+          "services": "⚙️ Services",
+          "partners": "🤝 Partners",
+          "news": "📰 News & Updates",
+          "contact": "📞 Contact Information"
+        },
+        "sections": {
+          "hero": {
+            "title": "Customize your homepage hero banner",
+            "heroTitle": "Title",
+            "heroSubtitle": "Subtitle",
+            "heroImage": "Hero Image"
+          },
+          "about": {
+            "title": "Tell your company's story",
+            "aboutTitle": "Title",
+            "aboutDescription": "Description",
+            "aboutImage": "About Image",
+            "highlights": "Highlights"
+          },
+          "services": {
+            "title": "Manage your service offerings",
+            "serviceTitle": "Title",
+            "serviceIcon": "Icon",
+            "serviceDescription": "Description",
+            "newBadge": "NEW",
+            "activeBadge": "Active"
+          },
+          "partners": {
+            "title": "Manage your business partners",
+            "partnerName": "Name",
+            "partnerLogo": "Logo"
+          },
+          "news": {
+            "title": "Share your latest news and announcements",
+            "newsTitle": "Title",
+            "newsDate": "Date",
+            "newsDescription": "Description",
+            "newsImage": "News Image"
+          },
+          "contact": {
+            "title": "Update your contact details",
+            "email": "Email",
+            "phone": "Phone",
+            "address": "Address",
+            "workingHours": "Working Hours",
+            "mapCoordinates": "📍 Map Coordinates",
+            "latitude": "Latitude",
+            "longitude": "Longitude",
+            "zoomLevel": "Zoom Level"
+          },
+          "validation": {
+            "validationError": "Please fix the following errors",
+            "heroTitleRequired": "Hero title is required",
+            "heroSubtitleRequired": "Hero subtitle is required",
+            "aboutTitleRequired": "About title is required",
+            "aboutDescriptionRequired": "About description is required",
+            "serviceTitleRequired": "Service title is required for service",
+            "serviceDescriptionRequired": "Service description is required for service",
+            "emailRequired": "Email is required",
+            "emailInvalid": "Please enter a valid email address",
+            "phoneRequired": "Phone number is required",
+            "addressRequired": "Address is required"
+          }
+        }
+      }
+    },
+    "MN": {
+      "sections": {
+        "services": {
+          "heading": "Манай үйлчилгээ",
+          "description": "Олон улсын худалдааны хэрэгцээнд тань тохирсон иж бүрэн логистикийн шийдлүүд"
+        },
+        "partners": {
+          "heading": "Манай хамтрагчид",
+          "description": "Дэлхий даяар онцгой үйлчилгээ хүргэхэд тусалдаг итгэлтэй түншлэлүүд",
+          "items": [
+            {
+              "id": 1,
+              "name": "Khan Bank",
+              "image": "/images/khan.png"
+            },
+            {
+              "id": 2,
+              "name": "TDB",
+              "image": "/images/tdb.png"
+            },
+            {
+              "id": 3,
+              "name": "Golomt Bank",
+              "image": "/images/golomtbank.png"
+            },
+            {
+              "id": 4,
+              "name": "XacBank",
+              "image": "/images/xacbank.png"
+            }
+          ]
+        },
+        "news": {
+          "heading": "Сүүлд гарсан мэдээ",
+          "description": "Бидний хамгийн сүүлийн үеийн хөгжил болон салбарын мэдээллээр шинэчлэгдэж байгаарай"
+        },
+        "contact": {
+          "heading": "Холбоо барих",
+          "description": "Таны тээвэрлэлтийн хэрэгцээний талаар манай логистикийн мэргэжилтнүүдтэй холбогдоорой",
+          "getInTouch": "Холбоо барих",
+          "email": "Имэйл",
+          "phone": "Утас",
+          "address": "Хаяг",
+          "workingHours": "Ажлын цаг",
+          "fullName": "Бүтэн нэр",
+          "emailAddress": "Имэйл хаяг",
+          "phoneNumber": "Утасны дугаар",
+          "message": "Зурвас",
+          "sendMessage": "Зурвас илгээх",
+          "successMessage": "Танд баярлалаа. Бид таньд удахгүй хариу өгөх болно."
+        }
+      },
+      "nav": {
+        "home": "Нүүр",
+        "about": "Бидний тухай",
+        "services": "Үйлчилгээ",
+        "partners": "Хамтрагчид",
+        "news": "Мэдээ",
+        "contact": "Холбоо барих"
+      },
+      "hero": {
+        "title": "Дэлхий даяар бизнесийг холбох",
+        "subtitle": "Мэргэжлийн логистикийн үйлчилгээ, бизнесийн итгэлцлийг бий болгоно",
+        "image": "https://trae-api-sg.mchost.guru/api/ide/v1/text_to_image?prompt=shipping%20containers%20stacked%20at%20port%20with%20blue%20sky%20commercial%20photography&image_size=landscape_16_9"
+      },
+      "about": {
+        "title": "Бидний компанийн тухай",
+        "description": "Бид бол газрын ачаа болон  ачаа зөөвөрлөлтөөр мэргэшсэн тэргүүлэх олон улсын компани юм. Бид таны дэлхийн худалдааны хэрэгцээнд нийцсэн бүхэлдээ логистикийн шийдлүүдийг санал болгодог.",
+        "image": "/images/freight.png",
+        "highlights": [
+          "Гүнзгий мэдлэг",
+          "Тэргүүлэх чанар",
+          "Өрсөлдөхүйц үнэ"
+        ]
+      },
+      "services": [
+        {
+          "id": 1,
+          "title": "Импорт болон экспортын худалдаа",
+          "description": "Дэлхийн зах зээлүүдийг холбох бүхэлдээ олон улсын худалдааны шийдлүүд, саадгүй импорт-экспорт үйл ажиллагаа болон гаалийн мэргэжил.",
+          "icon": "globe"
+        },
+        {
+          "id": 2,
+          "title": "Олон улсын эх үүсвэр",
+          "description": "Итгэмжлэгдсэн дэлхийн нийлүүлэгчдээс стратегийн бүтээгдэхүүн эх үүсвэр, таны бизнесэд чанартай бүтээгдэхүүн өрсөлдөхүйц үнээр хангах.",
+          "icon": "search"
+        },
+        {
+          "id": 3,
+          "title": "Худалдааны бичиг баримт",
+          "description": "Бүх олон улсын худалдааны бичиг баримт, гэрчилгээ болон холбогдох шаардлагыг мэргэжлээр боловсруулж, саадгүй хил дамнасан гүйлгээ.",
+          "icon": "document"
+        },
+        {
+          "id": 4,
+          "title": "Дэлхийн логистик",
+          "description": "Олон улсын худалдааны бүхэлдээ логистикийн шийдлүүд, нийлүүлэгчээс чиглэл хүртэл бодит цагийн хяналт болон зохицуулалт.",
+          "icon": "shipping"
+        },
+        {
+          "id": 5,
+          "title": "Зах зээлийн шинжилгээ",
+          "description": "Бүхэлдээ зах зээлийн судалгаа болон худалдааны шинжилгээ, ашигтай боломжуудыг таних болон дэлхийн зах зээлийн чиг хандлагыг илрүүлэх.",
+          "icon": "chart"
+        },
+        {
+          "id": 6,
+          "title": "Худалдааны санхүү",
+          "description": "Аюулгүй төлбөрийн шийдлүүд болон худалдааны санхүүгийн үйлчилгээ, кредит захидал, худалдааны баталгаа болон валютын удирдлага.",
+          "icon": "money"
+        }
+      ],
+      "partners": [
+        {
+          "id": 1,
+          "name": "Khan Bank",
+          "logo": "/uploads/58d18f3e-b966-486f-b5a7-a708cb685355.png",
+          "image": "/uploads/58d18f3e-b966-486f-b5a7-a708cb685355.png"
+        },
+        {
+          "id": 2,
+          "name": "TDB",
+          "logo": "/uploads/b9ee47ae-c90e-4b8e-b0f0-5bc4a3d36199.png",
+          "image": "/uploads/b9ee47ae-c90e-4b8e-b0f0-5bc4a3d36199.png"
+        },
+        {
+          "id": 3,
+          "name": "Golomt Bank",
+          "logo": "/uploads/09ba1127-ab12-4dca-8101-1563d0ed156e.png",
+          "image": "/uploads/09ba1127-ab12-4dca-8101-1563d0ed156e.png"
+        },
+        {
+          "id": 4,
+          "name": "Xac Bank",
+          "logo": "/uploads/ac64ffa4-a622-41c4-93a7-34ffdd7df5a8.png",
+          "image": "/uploads/ac64ffa4-a622-41c4-93a7-34ffdd7df5a8.png"
+        }
+      ],
+      "news": [
+        {
+          "id": 1,
+          "title": "Шинэ Азийн худалдааны түншлэл",
+          "description": "Бид Азийн тэргүүлэх үйлдвэрлэгчидтэй стратегийн түншлэл байгуулж, импорт-экспортын чадавхаа өргөжүүлж байгаадаа баяртай байна.",
+          "image": "/images/baraa.png",
+          "date": "2024-01-15"
+        },
+        {
+          "id": 2,
+          "title": "Сайжруулсан худалдааны бичиг баримтын систем",
+          "description": "Бидний шинэ автоматжуулсан бичиг баримтын систем олон улсын худалдааны үйл явцыг хурдасгаж, боловсруулалтын хугацааг 40% бууруулдаг.",
+          "image": "/images/hynalt.png",
+          "date": "2024-01-10"
+        },
+        {
+          "id": 3,
+          "title": "Худалдааны санхүүгийн шийдлүүдийг эхлүүлэв",
+          "description": "Олон улсын гүйлгээнд зориулсан кредит захидал, валютын хамгаалалт бүхий иж бүрэн худалдааны санхүүгийн үйлчилгээг танилцуулж байна.",
+          "image": "/images/sustainability.png",
+          "date": "2024-01-05"
+        },
+        {
+          "id": 1763789610066,
+          "title": "dasd",
+          "description": "dasdadasddsaadadsadasdsadasdsaddasdadasddsaadadsadasdsadasdsaddasdadasddsaadadsadasdsadasdsaddasdadasddsaadadsadasdsadasdsaddasdadasddsaadadsadasdsadasdsad",
+          "image": "/uploads/bd3e5b78-25d5-4070-ab7e-4a1923f9b1c5.png",
+          "date": "2025-11-22"
+        }
+      ],
+      "contact": {
+        "email": "info@tradelogistics.com",
+        "phone": "+976 99111111",
+        "address": "Улаанбаатар, Монгол",
+        "workingHours": "Даваа-Баасан: 8:00-18:00",
+        "map": {
+          "lat": 47.921944,
+          "lng": 106.915278,
+          "zoom": 15
+        },
+        "hours": {
+          "weekdayStart": "08:00",
+          "weekdayEnd": "18:00",
+          "saturdayStart": "10:00",
+          "saturdayEnd": "16:00",
+          "sundayStart": "",
+          "sundayEnd": ""
+        }
+      },
+      "company": {
+        "name": "Трэйд Ложистикс Интернэшнл",
+        "tagline": "Дэлхий даяар бизнесийг холбох",
+        "phone": "+976 99111111",
+        "email": "info@tradelogistics.com",
+        "address": "Улаанбаатар, Монгол"
+      },
+      "admin": {
+        "login": {
+          "title": "Админ Портал",
+          "subtitle": "Вэбсайтын агуулгыг удирдахын тулд нэвтэрнэ үү",
+          "username": "Хэрэглэгчийн нэр",
+          "password": "Нууц үг",
+          "submit": "Нэвтрэх",
+          "error": "Буруу нэвтрэх мэдээлэл",
+          "loading": "Нэвтрж байна...",
+          "defaultCredentials": "Анхдагч нэвтрэх мэдээлэл"
+        },
+        "dashboard": {
+          "title": "Агуулга Удирдах",
+          "subtitle": "Админ Панел",
+          "language": "Хэл",
+          "save": "Өөрчлөлтийг Хадгалах",
+          "saving": "Хадгалж байна...",
+          "success": "✅ Агуулга амжилттай хадгалагдлаа!",
+          "error": "❌ Агуулга хадгалахад алдаа гарлаа",
+          "logout": "Гарах"
+        },
+        "navigation": {
+          "hero": "🎨 Гол Хэсэг",
+          "about": "👥 Бидний Тухай",
+          "services": "⚙️ Үйлчилгээ",
+          "partners": "🤝 Хамтрагчид",
+          "news": "📰 Мэдээ & Мэдээлэл",
+          "contact": "📞 Холбоо Барих Мэдээлэл"
+        },
+        "sections": {
+          "hero": {
+            "title": "Нүүр хуудасын гол баннерыг өөрчлөх",
+            "heroTitle": "Гарчиг",
+            "heroSubtitle": "Дэд гарчиг",
+            "heroImage": "Гол Зураг"
+          },
+          "about": {
+            "title": "Компанийн түүхийг өгүүлэх",
+            "aboutTitle": "Гарчиг",
+            "aboutDescription": "Тайлбар",
+            "aboutImage": "Бидний Тухай Зураг",
+            "highlights": "Онцлох зүйлс"
+          },
+          "services": {
+            "title": "Үйлчилгээнүүдээ удирдах",
+            "serviceTitle": "Гарчиг",
+            "serviceIcon": "Тэмдэг",
+            "serviceDescription": "Тайлбар",
+            "newBadge": "ШИНЭ",
+            "activeBadge": "Идэвхтэй"
+          },
+          "partners": {
+            "title": "Бизнесийн хамтрагчдаа удирдах",
+            "partnerName": "Нэр",
+            "partnerLogo": "Лого"
+          },
+          "news": {
+            "title": "Сүүлийн үеийн мэдээ мэдээллээ хуваалцах",
+            "newsTitle": "Гарчиг",
+            "newsDate": "Огноо",
+            "newsDescription": "Тайлбар",
+            "newsImage": "Мэдээний Зураг"
+          },
+          "contact": {
+            "title": "Холбоо барих мэдээллээ шинэчлэх",
+            "email": "Имэйл",
+            "phone": "Утас",
+            "address": "Хаяг",
+            "workingHours": "Ажлын Цаг",
+            "mapCoordinates": "📍 Газрын Зурын Координат",
+            "latitude": "Өргөрөг",
+            "longitude": "Уртраг",
+            "zoomLevel": "Томруулах Түвшин"
+          },
+          "validation": {
+            "validationError": "Дараах алдааг засна уу",
+            "heroTitleRequired": "Гол гарчиг шаардлагатай",
+            "heroSubtitleRequired": "Гол дэд гарчиг шаардлагатай",
+            "aboutTitleRequired": "Бидний тухай гарчиг шаардлагатай",
+            "aboutDescriptionRequired": "Бидний тухай тайлбар шаардлагатай",
+            "serviceTitleRequired": "Үйлчилгээний гарчиг шаардлагатай",
+            "serviceDescriptionRequired": "Үйлчилгээний тайлбар шаардлагатай",
+            "emailRequired": "Имэйл шаардлагатай",
+            "emailInvalid": "Зөв имэйл хаяг оруулна уу",
+            "phoneRequired": "Утасны дугаар шаардлагатай",
+            "addressRequired": "Хаяг шаардлагатай"
+          }
+        }
+      }
+    }
+  }
+}

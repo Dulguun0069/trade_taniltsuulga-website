@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Trade Logistics International Website
+
+A clean, modern, responsive single-page international trade presentation website built with Next.js.
+
+## Features
+
+- **Single-Page Design**: All content on one page with smooth anchor scrolling
+- **Responsive Layout**: Mobile, tablet, and desktop optimized
+- **Corporate Blue & White Theme**: Professional design following your requirements
+- **Content Management**: Admin panel for editing all content via JSON files
+- **No Database**: All content stored in local JSON files
+- **Trade-Focused Images**: Maritime, shipping, and logistics imagery (no aviation content)
+
+## Sections
+
+- **Home**: Hero section with call-to-action
+- **About**: Company information and highlights
+- **Services**: Sea freight, land freight, project cargo, customs handling, supply chain solutions
+- **Partners**: Partner company logos
+- **News**: Latest company news and updates
+- **Contact**: Contact information and form
+
+## Admin Panel
+
+Access the admin panel at `/admin` with password: `admin123`
+
+The admin panel allows you to:
+- Edit hero section (title, subtitle, button text, image)
+- Update about section content
+- Modify services (title, description, icons)
+- Change partner logos
+- Edit news items
+- Update contact information
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create a `.env.local` file with:
+- `ADMIN_PASSWORD`: Password for admin panel access
+- `JWT_SECRET`: Secret key for JWT authentication
 
-## Learn More
+## Content Management
 
-To learn more about Next.js, take a look at the following resources:
+All content is stored in `/data/content.json`. The admin panel provides a user-friendly interface to edit this content without touching the JSON file directly.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Images
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Images are loaded from the AI image generation service. You can replace these with your own images by updating the image URLs in the admin panel.
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This website can be deployed to any hosting service that supports Next.js:
+- Vercel (recommended)
+- Netlify
+- Digital Ocean App Platform
+- AWS Amplify
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Tech Stack
+
+- Next.js 14 (latest)
+- TypeScript
+- Tailwind CSS
+- JSON-based content management
+- JWT authentication for admin panel
